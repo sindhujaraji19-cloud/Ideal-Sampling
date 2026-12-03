@@ -1,7 +1,5 @@
 
 # Ideal, Natural, & Flat-top -Sampling
-# NAME: sindhuja.I
-# REG NO: 212224060251
 # Aim
 Write a simple Python program for the construction and reconstruction of ideal, natural, and flattop sampling.
 # Tools required
